@@ -1,4 +1,4 @@
-# ## App name: 2Do
+# App name: 2Do
 
 ## App description: exactly as it would appear on the Play Store:
 
